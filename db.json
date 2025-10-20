@@ -1,0 +1,77 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "name": "Plot",
+      "type": "Plot",
+      "price": 250000,
+      "location": "Pune",
+      "description": "A large plot of land available for development.",
+      "imageUrl": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Shed",
+      "type": "Shed",
+      "price": 76000,
+      "location": "Bengaluru",
+      "description": "An industrial shed in a prime location.",
+      "imageUrl": "https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Retail Store",
+      "type": "Retail Store",
+      "price": 150000,
+      "location": "Hyderabad",
+      "description": "A commercial retail space in city center.",
+      "imageUrl": "https://images.unsplash.com/photo-1529429612779-c8e40ef2f36e?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Plot Store",
+      "type": "Plot",
+      "price": 200000,
+      "location": "Khermai",
+      "description": "A spacious plot situated in serene area.",
+      "imageUrl": "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Jalpur",
+      "type": "Apartment",
+      "price": 300000,
+      "location": "Chennai",
+      "description": "A modern apartment in the heart of the city.",
+      "imageUrl": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 6,
+      "name": "Municai",
+      "type": "Villa",
+      "price": 30000,
+      "location": "Mumbai",
+      "description": "A luxurious villa with modern amenities.",
+      "imageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 7,
+      "name": "Commercial Space",
+      "type": "Retail Store",
+      "price": 175000,
+      "location": "Kolkata",
+      "description": "A commercial space perfect for retail business.",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 8,
+      "name": "Jaipur Villa",
+      "type": "Villa",
+      "price": 160000,
+      "location": "Jaipur",
+      "description": "A beautiful villa in the pink city.",
+      "imageUrl": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop"
+    }
+  ]
+}
+
